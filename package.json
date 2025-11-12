@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "readline-sync": "^1.4.10"
+  },
+  "name": "chalk",
+  "version": "1.0.0",
+  "description": "this is the contunition of the node.js repo",
+  "main": "app.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaifansari14/chalk.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kaifansari14/chalk/issues"
+  },
+  "homepage": "https://github.com/kaifansari14/chalk#readme"
+}
